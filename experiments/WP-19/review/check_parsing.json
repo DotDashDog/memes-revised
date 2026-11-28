@@ -1,0 +1,491 @@
+{
+ "parsing": {
+  "qwen3vl8b": {
+   "first_pass_parse": {
+    "strict": 785,
+    "brace_appended": 7,
+    "truncated:fail": 5
+   },
+   "n_brace_appended": 7,
+   "brace_appended_but_stored_as_error": [],
+   "stored_entries_not_from_greedy_first_pass": 10,
+   "stored_errors": 7,
+   "brace_tail_chars": {
+    ".\"": 7
+   }
+  },
+  "qwen3vl8bfp8": {
+   "first_pass_parse": {
+    "strict": 791,
+    "brace_appended": 3,
+    "truncated:fail": 3
+   },
+   "n_brace_appended": 3,
+   "brace_appended_but_stored_as_error": [],
+   "stored_entries_not_from_greedy_first_pass": 6,
+   "stored_errors": 6,
+   "brace_tail_chars": {
+    ".\"": 3
+   }
+  },
+  "qwen3vl4b": {
+   "first_pass_parse": {
+    "strict": 792,
+    "truncated:fail": 5
+   },
+   "n_brace_appended": 0,
+   "brace_appended_but_stored_as_error": [],
+   "stored_entries_not_from_greedy_first_pass": 4,
+   "stored_errors": 22,
+   "brace_tail_chars": {}
+  },
+  "qwen3vl8bfp8_v2": {
+   "first_pass_parse": {
+    "strict": 718,
+    "brace_appended": 76,
+    "truncated:fail": 3
+   },
+   "n_brace_appended": 76,
+   "brace_appended_but_stored_as_error": [],
+   "stored_entries_not_from_greedy_first_pass": 3,
+   "stored_errors": 4,
+   "brace_tail_chars": {
+    ".\"": 76
+   }
+  }
+ },
+ "copying_counts": {
+  "Ice Bucket Challenge": {
+   "opus": {
+    "template": 0,
+    "referents": 0,
+    "premise": 0,
+    "any_field_n": 0
+   },
+   "qwen3vl8b": {
+    "template": 0,
+    "referents": 0,
+    "premise": 0,
+    "any_field_n": 0
+   },
+   "qwen3vl8bfp8": {
+    "template": 0,
+    "referents": 0,
+    "premise": 0,
+    "any_field_n": 0,
+    "raw_reply_n": 0
+   },
+   "qwen3vl8bfp8_v2": {
+    "template": 1,
+    "referents": 7,
+    "premise": 6,
+    "any_field_n": 7,
+    "raw_reply_n": 7
+   }
+  },
+  "Drake Hotline Bling": {
+   "opus": {
+    "template": 5,
+    "referents": 1,
+    "premise": 0,
+    "any_field_n": 6
+   },
+   "qwen3vl8b": {
+    "template": 6,
+    "referents": 2,
+    "premise": 1,
+    "any_field_n": 8
+   },
+   "qwen3vl8bfp8": {
+    "template": 7,
+    "referents": 3,
+    "premise": 1,
+    "any_field_n": 10,
+    "raw_reply_n": 10
+   },
+   "qwen3vl8bfp8_v2": {
+    "template": 0,
+    "referents": 0,
+    "premise": 0,
+    "any_field_n": 0,
+    "raw_reply_n": 0
+   }
+  },
+  "Surprised Pikachu": {
+   "opus": {
+    "template": 5,
+    "referents": 3,
+    "premise": 5,
+    "any_field_n": 8
+   },
+   "qwen3vl8b": {
+    "template": 8,
+    "referents": 1,
+    "premise": 0,
+    "any_field_n": 8
+   },
+   "qwen3vl8bfp8": {
+    "template": 8,
+    "referents": 1,
+    "premise": 1,
+    "any_field_n": 8,
+    "raw_reply_n": 8
+   },
+   "qwen3vl8bfp8_v2": {
+    "template": 2,
+    "referents": 1,
+    "premise": 1,
+    "any_field_n": 4,
+    "raw_reply_n": 4
+   }
+  },
+  "Distracted Boyfriend": {
+   "opus": {
+    "template": 1,
+    "referents": 0,
+    "premise": 0,
+    "any_field_n": 1
+   },
+   "qwen3vl8b": {
+    "template": 1,
+    "referents": 0,
+    "premise": 0,
+    "any_field_n": 1
+   },
+   "qwen3vl8bfp8": {
+    "template": 1,
+    "referents": 0,
+    "premise": 1,
+    "any_field_n": 1,
+    "raw_reply_n": 1
+   },
+   "qwen3vl8bfp8_v2": {
+    "template": 14,
+    "referents": 2,
+    "premise": 0,
+    "any_field_n": 15,
+    "raw_reply_n": 14
+   }
+  },
+  "Two Buttons": {
+   "opus": {
+    "template": 0,
+    "referents": 0,
+    "premise": 0,
+    "any_field_n": 0
+   },
+   "qwen3vl8b": {
+    "template": 0,
+    "referents": 0,
+    "premise": 0,
+    "any_field_n": 0
+   },
+   "qwen3vl8bfp8": {
+    "template": 0,
+    "referents": 0,
+    "premise": 0,
+    "any_field_n": 0,
+    "raw_reply_n": 0
+   },
+   "qwen3vl8bfp8_v2": {
+    "template": 4,
+    "referents": 0,
+    "premise": 0,
+    "any_field_n": 4,
+    "raw_reply_n": 4
+   }
+  }
+ },
+ "copying_cross": {
+  "Distracted Boyfriend": {
+   "adzu14": {
+    "v2_template": "Distracted Boyfriend",
+    "v2_referents": [
+     "Jon Viter"
+    ],
+    "v1fp8_template": "Drake Hotline Bling",
+    "opus_template": "student in class hand on chest offended \"who, me?\" look",
+    "opus_referents": []
+   },
+   "ak0l72": {
+    "v2_template": "Distracted Boyfriend",
+    "v2_referents": [
+     "Halo",
+     "n word"
+    ],
+    "v1fp8_template": "Young man adjusting glasses with smug expression",
+    "opus_template": "Halo Spartan 'Wait, that's racist'",
+    "opus_referents": [
+     "n-word"
+    ]
+   },
+   "ar4l63": {
+    "v2_template": "Distracted Boyfriend",
+    "v2_referents": [],
+    "v1fp8_template": null,
+    "opus_template": "none",
+    "opus_referents": [
+     "Look at this meme / I saw that earlier"
+    ]
+   },
+   "bdjgd0": {
+    "v2_template": "Distracted Boyfriend",
+    "v2_referents": [],
+    "v1fp8_template": null,
+    "opus_template": "blurry close-up selfie of boy with glasses",
+    "opus_referents": []
+   },
+   "biky9r": {
+    "v2_template": "Distracted Boyfriend",
+    "v2_referents": [
+     "Anime Girl Sweat Tea",
+     "Distracted Boyfriend"
+    ],
+    "v1fp8_template": "Meme with bird and text overlay",
+    "opus_template": "Every day we stray further from God (Perry the Platypus)",
+    "opus_referents": [
+     "anime girl sweat tea"
+    ]
+   },
+   "bm8p01": {
+    "v2_template": "Distracted Boyfriend",
+    "v2_referents": [
+     "Reddit"
+    ],
+    "v1fp8_template": "Man looking at woman on lounge chair, then at camera",
+    "opus_template": "It's Always Sunny Dennis at the pool 'Lie back down'",
+    "opus_referents": []
+   },
+   "bpcj4t": {
+    "v2_template": "Distracted Boyfriend",
+    "v2_referents": [],
+    "v1fp8_template": null,
+    "opus_template": "none",
+    "opus_referents": [
+     "69 nice"
+    ]
+   },
+   "clo1g5": {
+    "v2_template": "Distracted Boyfriend",
+    "v2_referents": [
+     "Reddit",
+     "69",
+     "420",
+     "normies"
+    ],
+    "v1fp8_template": "man looking at woman on beach chair",
+    "opus_template": "It's Always Sunny Dennis at the pool 'Lie back down'",
+    "opus_referents": [
+     "69 (sex number)",
+     "420",
+     "normies"
+    ]
+   },
+   "clr1zi": {
+    "v2_template": "Distracted Boyfriend",
+    "v2_referents": [
+     "Dark Souls 3",
+     "PvP",
+     "LAG",
+     "META"
+    ],
+    "v1fp8_template": "Anime character reaching for butterfly",
+    "opus_template": "Is this a pigeon?",
+    "opus_referents": [
+     "Dark Souls 3 PvP"
+    ]
+   },
+   "d149xo": {
+    "v2_template": "Distracted Boyfriend",
+    "v2_referents": [
+     "TikTok"
+    ],
+    "v1fp8_template": "Phineas and Ferb Dr. Doofenshmirtz",
+    "opus_template": "Doofenshmirtz -inator (Drake-style)",
+    "opus_referents": [
+     "TikTok",
+     "Phineas and Ferb"
+    ]
+   },
+   "dk68uk": {
+    "v2_template": "Distracted Boyfriend",
+    "v2_referents": [],
+    "v1fp8_template": "Man watching woman walk away then being approached by another man",
+    "opus_template": "Guy getting stopped by friend (Get Out / \"Not today\" man holding back)",
+    "opus_referents": []
+   },
+   "dosg5l": {
+    "v2_template": "Distracted Boyfriend",
+    "v2_referents": [
+     "69 upvotes"
+    ],
+    "v1fp8_template": "Man watching woman walk by, then being confronted",
+    "opus_template": "man stopped by friend's hand on chest as woman walks past",
+    "opus_referents": [
+     "69 upvotes",
+     "Reddit 'hot' page"
+    ]
+   },
+   "dph5xx": {
+    "v2_template": "Distracted Boyfriend",
+    "v2_referents": [
+     "Elon Musk",
+     "Tobi Lutke",
+     "Team Trees"
+    ],
+    "v1fp8_template": "The 'Distracted Boyfriend' meme template",
+    "opus_template": "Distracted boyfriend",
+    "opus_referents": [
+     "Team Trees",
+     "Elon Musk",
+     "Tobi Lütke"
+    ]
+   },
+   "e6uh6l": {
+    "v2_template": "Two people looking at a banana on a wall",
+    "v2_referents": [
+     "Art Basel Miami",
+     "Banana duct-taped to a wall",
+     "Distracted Boyfriend"
+    ],
+    "v1fp8_template": "Two people looking at a banana on a wall / bird with text",
+    "opus_template": "Perry the Platypus 'Every day we stray further from God'",
+    "opus_referents": [
+     "Comedian (duct-taped banana)",
+     "Art Basel Miami"
+    ]
+   },
+   "edp8ig": {
+    "v2_template": "Distracted Boyfriend",
+    "v2_referents": [
+     "Reddit Silver"
+    ],
+    "v1fp8_template": "Gravity Falls character holding a note with surprised expression",
+    "opus_template": "This is worthless (Gravity Falls)",
+    "opus_referents": [
+     "Reddit silver"
+    ]
+   }
+  },
+  "Ice Bucket Challenge": {
+   "amijb8": {
+    "v2_template": "Tom from Tom and Jerry with exaggerated muscles",
+    "v2_referents": [
+     "Ice Bucket Challenge"
+    ],
+    "v1fp8_template": "Tom from Tom and Jerry with exaggerated muscles",
+    "opus_template": "Buff Tom facing tiny Jerry",
+    "opus_referents": [
+     "airport liquid restrictions"
+    ]
+   },
+   "bwp7am": {
+    "v2_template": "Thanos removing a gem from Vision's head",
+    "v2_referents": [
+     "Ice Bucket Challenge"
+    ],
+    "v1fp8_template": "Thanos removing a gem from Vision's head",
+    "opus_template": "Thanos taking Mind Stone from Vision",
+    "opus_referents": [
+     "Avengers: Infinity War"
+    ]
+   },
+   "c323hh": {
+    "v2_template": "Man at press conference looking away from crowd",
+    "v2_referents": [
+     "Zac Efron",
+     "Ice Bucket Challenge"
+    ],
+    "v1fp8_template": "man at press conference surrounded by crowd",
+    "opus_template": "Reporters crowding one spot while lone player sits ignored (NBA Draft)",
+    "opus_referents": [
+     "Zac Efron"
+    ]
+   },
+   "cggo75": {
+    "v2_template": "Man pouring water on himself while holding a product",
+    "v2_referents": [
+     "Ice Bucket Challenge"
+    ],
+    "v1fp8_template": "Man reacting to water leaking from container",
+    "opus_template": "Flex Tape (Phil Swift)",
+    "opus_referents": []
+   },
+   "cpf18v": {
+    "v2_template": "Mannequin head looking at water bottle",
+    "v2_referents": [
+     "Ice Bucket Challenge"
+    ],
+    "v1fp8_template": "mannequin head looking at water bottle",
+    "opus_template": "Ah yes, enslaved (Meme Man)",
+    "opus_referents": [
+     "Ah yes, enslaved"
+    ]
+   },
+   "cprffs": {
+    "v2_template": "Ice Bucket Challenge with hand holding ice cream",
+    "v2_referents": [
+     "Ice Bucket Challenge"
+    ],
+    "v1fp8_template": "man throwing ice cream into water",
+    "opus_template": "Phil Swift Flex Tape (that's a lot of damage)",
+    "opus_referents": []
+   },
+   "d2muk9": {
+    "v2_template": "Scooby-Doo character revealing a hidden image",
+    "v2_referents": [
+     "Scooby-Doo",
+     "Chess",
+     "Ice Bucket Challenge"
+    ],
+    "v1fp8_template": "Fred Flintstone revealing a hidden object",
+    "opus_template": "Scooby-Doo unmasking (Fred removes villain's hood)",
+    "opus_referents": []
+   }
+  },
+  "Two Buttons": {
+   "bvha4e": {
+    "v2_template": "Two Buttons",
+    "v2_referents": [],
+    "v1fp8_template": "Red button with two options and a comment",
+    "opus_template": "Will you press the button",
+    "opus_referents": []
+   },
+   "cq6hea": {
+    "v2_template": "Two Buttons",
+    "v2_referents": [
+     "Run as administrator"
+    ],
+    "v1fp8_template": "Two men running side by side, one in casual clothes, one in suit",
+    "opus_template": "Sims running casual versus suit",
+    "opus_referents": [
+     "Run as administrator",
+     "The Sims"
+    ]
+   },
+   "d835an": {
+    "v2_template": "Two Buttons",
+    "v2_referents": [],
+    "v1fp8_template": "Red button with smiley face and keyboard key F",
+    "opus_template": "Starter pack",
+    "opus_referents": [
+     "Roblox oof",
+     "Press F to pay respects",
+     "Outstanding move"
+    ]
+   },
+   "dhefwp": {
+    "v2_template": "Two Buttons",
+    "v2_referents": [
+     "Fortnite"
+    ],
+    "v1fp8_template": "Fortnite end screen with uninstall and quit buttons",
+    "opus_template": "none",
+    "opus_referents": [
+     "Fortnite The End event",
+     "Fortnite black hole"
+    ]
+   }
+  }
+ }
+}

@@ -19,7 +19,7 @@ tower). The clustering audit (WP-04) and its diagnostic, on 797 hand-checked ima
   with a general sentence model (`BAAI/bge-base-en-v1.5`) ranks same-meme pairs better:
   0.86 against 0.77 on agent labels (probability that a same-meme pair is more similar than
   another pair), and 0.77 against 0.68 for the whole concatenated pipeline on the user's own
-  99 same-meme answers.
+  99 same-meme answers (a gain the later review rates as suggestive only; see Evidence).
 - **Concatenating the image vector lets the picture outvote the meaning.** With the image
   vector appended, a different-meme pair on the same template is more similar than a
   same-meme pair on different templates 72% of the time. Appending the image vector to
@@ -92,8 +92,17 @@ Implemented as `embed_channels` in `experiments/wp01/pipelines.py`. The old
 - WP-04 log: scored run, independent review, diagnostic (2026-11-27), and local description
   models (2026-11-28). Numbers above are from `experiments/WP-04/sample-001/diagnose_failure.json`,
   `experiments/WP-19/description_eval.json` and `description_followup.json`.
-- Confidence: the encoder comparison is author-computed and has not been independently
-  reviewed; the user-answer comparison rests on 99 pairs (0.77, interval 0.67-0.86, against
-  0.68, interval 0.57-0.78; paired difference +0.096, interval 0.003 to 0.188, so positive
-  but only just clear of zero on this reference alone). The direction is the same on every
-  reference used.
+- Confidence, after independent review on 2026-11-28 (WP-04 log): **the gain from the
+  sentence model over the old concatenated pipeline is suggestive, not established.** On
+  the user's 99 answers it is +0.096 (0.77 against 0.68); the interval is 0.002 to 0.188
+  when pairs are resampled, and reaches zero (-0.008 to 0.187) when resampling respects
+  pairs that share an image or family; it does not survive a correction for the eleven
+  comparisons made on those pairs, and the pair sample favours text over image by
+  construction. What is solid: extracted text through the sentence model beats the image
+  alone on the user's answers, and the CLIP text tower ranks same-meme pairs worse than
+  the sentence model on the same text against agent labels (0.77 against 0.86).
+- Why the decision does not depend on that gain being large: keeping the channels separate
+  discards nothing (they can be concatenated again at any time), it removes a real bug, and
+  it lets the template question and the meaning question each use the channel that suits
+  it. The choice of `bge-base-en-v1.5` in particular is the least certain part and is left
+  open to change above.

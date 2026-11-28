@@ -115,7 +115,7 @@ a{color:var(--accent)}
 </section>
 
 <section id="descriptions">
-  <div class="headrow"><h2>Can a better description of each meme fix it?</h2><span class="chip warn">author only, review under way</span></div>
+  <div class="headrow"><h2>Can a better description of each meme fix it?</h2><span class="chip ok">independently reviewed</span><span class="chip warn">with caveats</span></div>
   <p>If the picture outvotes the meaning, describe the meaning in words and embed the words. Three sources were tried on the same 797 posts: the text already printed on the image, a description written by a vision-language model small enough to run on the 3090, and a description written by Opus. Each is scored on how well it predicts your own 99 same-meme answers.</p>
   <figure>
     <div class="chart"><svg viewBox="0 0 720 340" role="img" aria-label="How well each representation predicts your same-meme answers, with 95% intervals">
@@ -147,6 +147,12 @@ a{color:var(--accent)}
     <div class="legend"><span>score, with 95% range</span><span class="new">the change you approved today</span></div>
     <figcaption><b>How to read it.</b> 0.5 is a coin flip, 1.0 is perfect agreement with you. Lines are 95% ranges; with 99 pairs they are wide, so neighbouring rows are often not distinguishable. <b>What it shows:</b> a steady climb from picture, to printed text, to written description. The local model lands between printed text and Opus.</figcaption>
   </figure>
+  <p><b>How far to trust it.</b> A second agent recomputed every number here with its own code, and they match. Its caveats matter more than the arithmetic:</p>
+  <ul>
+    <li><b>Your 99 pairs are not fully independent of Opus.</b> Most of the pairs you answered "yes" to were picked from groups the agents had formed using Opus descriptions. So this score partly measures agreement with those agents, and the Opus row is flattered. I told you earlier that your answers were free of that bias; that was wrong.</li>
+    <li><b>Eight sources on 99 pairs is a lot of comparisons.</b> After correcting for that, two differences are solid: printed text beats the picture alone, and the local description plus its transcription beats printed text. The others, including the local description without its transcription, are suggestive.</li>
+    <li><b>8-bit:</b> no loss was detected, but a loss of up to about 0.05 cannot be ruled out.</li>
+  </ul>
   <div class="tablebox"><table>
     <thead><tr><th>Source</th><th class="num">Predicts your answers</th><th class="num">Share of a meme family kept together*</th><th class="num">Speed on the 3090</th><th class="num">Ten million images</th></tr></thead>
     <tbody>
@@ -157,9 +163,11 @@ a{color:var(--accent)}
       <tr><td>Local 8B + its own transcription</td><td class="num">0.88</td><td class="num">0.29</td><td class="num">3.5 / s</td><td class="num">about 33 days</td></tr>
       <tr><td>Opus</td><td class="num">0.92</td><td class="num">0.49</td><td class="num">not local</td><td class="num">paid</td></tr>
     </tbody></table></div>
-  <p class="muted">*When clusters are tuned to be 90% pure, judged against the agent-made labels. Those labels were built from the Opus descriptions, so this column flatters Opus; your answers do not.</p>
+  <p class="muted">*When clusters are tuned to be 90% pure, judged against the agent-made labels. Those labels were built from the Opus descriptions, so this column flatters Opus strongly, and the first column does so mildly.</p>
   <h3>The change you approved</h3>
-  <p>The image and the text are now two separate channels, and the text is embedded with a general sentence model in place of the image model's own text encoder. On your answers that moves the score from 0.68 to 0.77 (difference +0.10, range 0.00 to 0.19) at no extra cost. It is recorded as decision 0018, the code is in, and the new code reproduces the measured score exactly. One consequence to know about: the sentence model was released in September 2023, so the held-out evaluation period has to start about a year later than it would have with the image model alone.</p>
+  <p>The image and the text are now two separate channels, and the text is embedded with a general sentence model in place of the image model's own text encoder. It is recorded as decision 0018, the code is in, and the new code reproduces the measured score exactly.</p>
+  <p><b>The evidence is weaker than I told you when you approved it.</b> On your answers the score moves from 0.68 to 0.77, but the reviewer's stricter analysis puts the range of that gain at &minus;0.01 to +0.19, and the pair sample happens to favour text over picture. The gain is likely real but not established. I still recommend the change, because it does not depend on the gain being large: keeping the two channels separate throws nothing away (they can be joined again at any time), it removes a real bug in which every text-free image shared one fake text vector, and printed text clearly does beat the picture alone. Say if you would rather it were revisited.</p>
+  <p class="muted">One consequence to know about: the sentence model was released in September 2023, so the held-out evaluation period has to start about a year later than it would have with the image model alone.</p>
   <h3>The second attempt at the local model did not help</h3>
   <p>I rewrote its prompt to give it the subreddit and month and to ask for standard names. I expected a modest gain. There was none: every difference from the first prompt is inside the noise (for example &minus;0.01 on your answers, range &minus;0.07 to +0.05). The outputs show why wording is not the problem:</p>
   <ul>

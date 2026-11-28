@@ -158,6 +158,58 @@ grades from the plots; no self-certified pass (AGENTS.md).
 
 <!-- Newest at top. -->
 
+- 2026-11-28 — **Independent review of the description-model results and of the evidence
+  behind ADR 0018 (fresh Opus agent, given the artifacts and seven claims to break; its own
+  scorer, embeddings and resampling). Status of those results: `agent-reviewed`, with the
+  corrections below.** Every headline number reproduced to the third decimal. What changes
+  is how much the numbers can carry.
+  (1) **The user's 99 pairs are not independent of the Opus descriptions.** 37 of the 45
+  "yes" pairs come from the stratum drawn from agent families, which were built from Opus
+  descriptions, and another stratum was drawn by matching Opus referent strings. The agent
+  labels by themselves score 0.88 on the user's answers. So the "user score" partly measures
+  agreement with the agent labels and the Opus ceiling on it is inflated; my statement that
+  it "owes nothing to any description" was wrong. Only the 11 pairs where the user and the
+  agents disagree are fully independent (on the 8 where the user said "same" and the agents
+  "different", descriptions still rank them higher than extracted text does: mean
+  percentile 0.57 text, 0.77 local 8B, 0.85 Opus).
+  (2) **Too many comparisons for 99 pairs.** Of 11 paired tests, two survive a correction
+  for multiplicity: extracted text beats image alone, and the 8B description plus its
+  transcription beats extracted text (+0.108; and that variant was picked after seeing
+  results). The 8B description alone against extracted text (+0.092) does not survive
+  (adjusted p 0.08).
+  (3) **The gain behind ADR 0018 is suggestive, not established.** New text channel minus
+  old concatenated pipeline on the user's answers: +0.096, interval 0.002 to 0.188 when
+  pairs are resampled, but -0.002 to 0.189 and -0.008 to 0.187 when resampling respects
+  pairs that share an image or a family; adjusted p 0.33. The pair sample also favours text
+  by construction (25 pairs were drawn as same-template-different-meme, which penalises
+  anything containing the image). Against agent labels the share kept at 90% purity rises by
+  0.076, interval -0.020 to 0.161 under the reviewer's half-sampling with re-clustering. The
+  figure had been computed in an unsaved script; `experiments/wp19/review/review_scores.py`
+  now produces it.
+  (4) **"8-bit costs nothing" should read "no loss detected".** Losses of up to about 0.03
+  to 0.06 are not excluded; only 196 of 797 descriptions are word-for-word identical between
+  the two precisions. Using that one difference as a noise floor was one draw, not a floor.
+  (5) **The speeds are not lower bounds.** The revised-prompt run had the CPU nearly idle
+  and ran at 3.41 images per second, no faster than the 3.48 measured under load. Whole-run
+  figures: 2.3 (8B), 3.5 (8B 8-bit), 5.0 (4B). The "5 to 9" quoted for the 4B model mixed a
+  short burst with whole-run rates and is withdrawn.
+  (6) **Prompt-example copying is shown for the revised prompt only.** Ice Bucket Challenge
+  7, Distracted Boyfriend 14 (1 correct), Two Buttons 4 (0 correct), confirmed in the raw
+  replies. The first prompt's example names appear about as often as Opus uses them, so
+  copying is not shown there. Template names are not part of the scored text, so only the 7
+  invented referents touch any score.
+  (7) Smaller points: my family bootstrap understates uncertainty by a factor of 1.2 to 1.7
+  (no conclusion flips except the one in (3)); the 26 near-identical pairs move several
+  differences by 0.02 to 0.04; the revised prompt leans slightly worse than the first, not
+  equal; 76, not 75, replies lacked the closing brace; the 4B model's 22 empty replies
+  contribute to its low score against agent labels; against agent labels on pair ranking
+  the 8B description is below extracted text (0.80 against 0.86), so "ties" holds only for
+  the share kept at 90% purity.
+  *Unchanged by the review:* the ordering image < extracted text < local description < Opus
+  description; the revised prompt did not help; Opus is far ahead against agent labels (as
+  expected, since they were built from its descriptions). Reviewer outputs:
+  `experiments/WP-19/review/`.
+
 - 2026-11-28 — **Revised prompt scored: no improvement; failure by the criterion set
   beforehand. Author-only, review requested.** Revised minus first prompt, same model
   (Qwen3-VL 8B, 8-bit), 797 images: user score -0.013 (95% interval -0.074 to 0.045), pair
